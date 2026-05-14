@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="300"
+    android:viewportHeight="300">
+
+    <!-- Green background -->
+    <path
+        android:fillColor="#2E7D32"
+        android:pathData="M0,0 L300,0 L300,300 L0,300 Z"/>
+
+    <!-- Clean white milk drop -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M150,60 C150,60 90,130 90,175 C90,215 117,245 150,245 C183,245 210,215 210,175 C210,130 150,60 150,60 Z"/>
+
+    <!-- Rupee vertical stem -->
+    <path
+        android:fillColor="#2E7D32"
+        android:pathData="M144,100 L144,220 L158,220 L158,100 Z"/>
+
+    <!-- Rupee top horizontal bar -->
+    <path
+        android:fillColor="#2E7D32"
+        android:pathData="M116,100 L184,100 L184,114 L116,114 Z"/>
+
+    <!-- Rupee middle horizontal bar -->
+    <path
+        android:fillColor="#2E7D32"
+        android:pathData="M116,130 L178,130 L178,144 L116,144 Z"/>
+
+    <!-- Rupee diagonal line -->
+    <path
+        android:fillColor="#2E7D32"
+        android:pathData="M144,144 L184,220 L168,220 L128,144 Z"/>
+
+</vector>

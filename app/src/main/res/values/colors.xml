@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="green_primary">#2E7D32</color>
+    <color name="green_dark">#1B5E20</color>
+    <color name="green_light">#E8F5E9</color>
+    <color name="green_medium">#66BB6A</color>
+    <color name="red_primary">#E53935</color>
+    <color name="red_light">#FFEBEE</color>
+    <color name="grey_text">#757575</color>
+    <color name="grey_light">#F5F7FA</color>
+    <color name="grey_border">#E0E0E0</color>
+    <color name="text_primary">#1A1A1A</color>
+    <color name="text_secondary">#888888</color>
+    <color name="amber">#F57C00</color>
+    <color name="amber_light">#FFF3E0</color>
+    <color name="blue_primary">#1565C0</color>
+    <color name="blue_light">#E3F2FD</color>
+    <color name="ic_launcher_background">#2E7D32</color>
+</resources>
